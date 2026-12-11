@@ -1,7 +1,7 @@
 package com.serilum.guiclock;
 
-import com.natamus.collective.globalcallbacks.CollectiveGuiCallback;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.globalcallbacks.CollectiveGuiCallback;
+import com.serilum.collective.services.Services;
 import com.serilum.guiclock.config.ConfigHandler;
 import com.serilum.guiclock.events.GUIEvent;
 

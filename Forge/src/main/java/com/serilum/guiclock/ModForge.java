@@ -1,7 +1,7 @@
 package com.serilum.guiclock;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.guiclock.forge.config.IntegrateForgeConfig;
 import com.serilum.guiclock.util.Reference;
 import net.minecraftforge.eventbus.api.bus.BusGroup;

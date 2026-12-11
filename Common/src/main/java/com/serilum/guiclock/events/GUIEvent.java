@@ -1,10 +1,10 @@
 package com.serilum.guiclock.events;
 
 import com.mojang.blaze3d.platform.Window;
-import com.natamus.collective.functions.ColourFunctions;
-import com.natamus.collective.functions.GUIFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
-import com.natamus.collective.functions.StringFunctions;
+import com.serilum.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.GUIFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.StringFunctions;
 import com.serilum.guiclock.config.ConfigHandler;
 import com.serilum.guiclock.util.Util;
 import net.minecraft.client.DeltaTracker;
